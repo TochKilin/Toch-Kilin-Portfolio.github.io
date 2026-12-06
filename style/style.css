@@ -380,7 +380,7 @@ body{
   
   
 }
-.feature-pro .box-project a{
+.feature-pro .box-project .box-project-1{
   background-color: #d6dbdf2d;
     width: 100%;
   height: 100%;
@@ -389,42 +389,42 @@ body{
   text-decoration: none;
 
 }
-.feature-pro .box-project a:hover{
+.feature-pro .box-project .box-project-1:hover{
   box-shadow: 0px 0px 10px 5px rgba(236, 228, 228, 0.2), 0 6px 20px 0 rgba(238, 235, 235, 0.19);
   transition: 0.5s;
 
 }
-.feature-pro .box-project a .box-pic{
+.feature-pro .box-project .box-project-1 .box-pic{
   width: 100%;
   height: 55%;
   /* background-color: rgb(105, 96, 96); */
 }
-.feature-pro .box-project a .box-pic img{
+.feature-pro .box-project .box-project-1 .box-pic img{
   width: 100%;
   height: 100%;
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
-.feature-pro .box-project a .box-title{
+.feature-pro .box-project .box-project-1 .box-title{
   width: 100%;
   height: 45%;
   /* background-color: rgb(30, 183, 114); */
 }
-.feature-pro .box-project a .box-title h4{
+.feature-pro .box-project .box-project-1 .box-title h4{
   color: #7fb3d5;
 }
-.feature-pro .box-project a .box-title .big-title{
+.feature-pro .box-project .box-project-1 .box-title .big-title{
   padding-left: 10px;
   padding-top: 5px;
 }
-.feature-pro .box-project a .box-title .small-title{
+.feature-pro .box-project .box-project-1 .box-title .small-title{
   padding-left: 10px;
   padding-top: 5px;
 }
-.feature-pro .box-project a .box-title .small-title p{
+.feature-pro .box-project .box-project-1 .box-title .small-title p{
   color: #eee;
 }
-.feature-pro .box-project a .box-title .icon-name button{
+.feature-pro .box-project .box-project-1 .box-title .icon-name button{
   margin-left: 10px;
   padding: 4px;
   /* padding-top: 15px; */
@@ -434,15 +434,15 @@ body{
   opacity: 0.8;
  
 }
-.feature-pro .box-project a .box-title .icon-name button:hover{
+.feature-pro .box-project .box-project-1 .box-title .icon-name button:hover{
   background-color: rgba(0, 0, 255, 0.259);
   color: #eee;
   transition: 0.5s;
 }
-.feature-pro .box-project a .box-title .g-h{
+.feature-pro .box-project .box-project-1 .box-title .g-h{
   padding-left: 10px;
 }
-.feature-pro .box-project a .box-title .g-h button{
+.feature-pro .box-project .box-project-1 .box-title .g-h button{
   margin-top: 10px;
   margin-left: 1px;
   /* padding: 3px; */
@@ -453,12 +453,12 @@ body{
   background-color: #d6dbdf2d;
   opacity: 0.8;
 }
-.feature-pro .box-project a .box-title .g-h button:hover{
+.feature-pro .box-project .box-project-1 .box-title .g-h button:hover{
     background-color: rgba(0, 0, 255, 0.259);
   color: #eee;
   transition: 0.5s;
 }
-.feature-pro .box-project a .box-title .g-h button i{
+.feature-pro .box-project .box-project-1 .box-title .g-h button i{
 padding: 4px;
 color: white;
 }
@@ -922,10 +922,6 @@ color: white;
 }
 
 
-
-
-
-
 .fade {
   position: absolute;
   inset: 0;
@@ -939,5 +935,330 @@ color: white;
   }
   100% {
     transform: translateX(-50%);
+  }
+}
+
+/* Responsive circular profile image */
+.box-profile .box-pic-1 .pic-pf {
+  width: clamp(180px, 24vw, 300px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.box-profile .box-pic-1 .pic-pf img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+.k-pink {
+  width: min(100%, 420px);
+}
+@media (max-width: 575.98px) {
+  .box-profile .box-pic-1 .pic-pf {
+    width: clamp(170px, 58vw, 240px);
+  }
+  .k-pink {
+    width: min(100%, 360px);
+  }
+}
+
+
+/* Keep the skill icons below the full profile portrait */
+.k-pink {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.k-pink .tag-list {
+  position: relative;
+  width: 100%;
+  height: 55px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+.k-pink .inner {
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+}
+.k-pink .fade {
+  inset: 0;
+}
+
+
+/* Animate skill icons across the lower part of the profile photo */
+.k-pink {
+  position: relative;
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  overflow: visible;
+}
+.k-pink .tag-list {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: -4px;
+  transform: translateX(-50%);
+  width: min(100vw - 32px, 420px);
+  height: 55px;
+  margin-top: 0;
+  overflow: hidden;
+}
+.k-pink .inner {
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+}
+
+
+/* Let skill cards grow to fit every item */
+.about-me .servic .web-de {
+  height: auto;
+  min-height: 310px;
+  padding-bottom: 14px;
+  box-sizing: border-box;
+}
+.about-me .servic .web-de .front-end {
+  height: auto;
+}
+.about-me .servic .web-de .front-end ul {
+  margin-bottom: 0;
+}
+
+
+/* Make all four skill cards equal height within each row */
+.about-me > .row {
+  align-items: stretch;
+}
+.about-me .servic {
+  display: flex;
+}
+.about-me .servic .web-de {
+  width: 100%;
+  height: 100%;
+}
+
+
+/* Work experience section */
+.experience {
+  margin-top: 32px;
+}
+.experience .title-experience h4 {
+  color: #7fb3d5;
+  text-align: center;
+  margin-bottom: 18px;
+}
+.experience-card-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.experience-card {
+  padding: 22px 24px;
+  border-radius: 8px;
+  background-color: #d6dbdf2d;
+  color: #eee;
+}
+.experience-card:hover {
+  box-shadow: 0 0 10px 5px rgba(236, 228, 228, 0.2), 0 6px 20px rgba(238, 235, 235, 0.19);
+  transition: 0.5s;
+}
+.experience-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.experience-heading h4 {
+  margin: 0;
+  color: #7fb3d5;
+  font-size: 20px;
+}
+.experience-heading span {
+  color: #7fb3d5;
+  white-space: nowrap;
+}
+.experience-role {
+  margin: 14px 0 8px;
+  font-weight: 600;
+}
+.experience-description {
+  margin: 0;
+  line-height: 1.6;
+}
+@media (max-width: 575.98px) {
+  .experience-card {
+    padding: 18px;
+  }
+  .experience-heading h4 {
+    font-size: 18px;
+  }
+}
+
+/* Stack the experience details like a skill card */
+.experience-card-wrap {
+  max-width: 320px;
+}
+.experience-card {
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.experience-heading {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 8px;
+}
+.experience-role {
+  margin-top: 18px;
+}
+
+
+.experience-logo {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 16px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+
+/* Keep experience cards together at the start of the row */
+.experience > .row {
+  justify-content: flex-start;
+}
+.experience-card-wrap {
+  flex: 0 0 320px;
+  width: 320px;
+  max-width: 320px;
+  margin: 0;
+}
+@media (max-width: 767.98px) {
+  .experience-card-wrap {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+
+/* Contact and social icon backgrounds */
+.box-send-email .box-contact .contact .box-img-1 {
+  width: 44px;
+  height: 44px;
+}
+.box-send-email .box-contact .contact .box-img-1 .img-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #36414b;
+  border-radius: 6px;
+}
+.box-send-email .box-contact .contact .box-img-1 .img-1 h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.box-send-email .box-contact .contact .box-img-1 .img-1 i {
+  width: auto;
+  height: auto;
+  padding: 0;
+  color: #7fb3d5;
+}
+.box-send-email .box-contact .contact ul li .media a.m-d .box-md {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background-color: #36414b;
+  border-radius: 6px;
+}
+.box-send-email .box-contact .contact ul li .media a.m-d .box-md h4 {
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+.box-send-email .box-contact .contact ul li .media a.m-d .box-md i {
+  color: #1877f2;
+  font-size: 24px;
+}
+
+
+/* Responsive experience cards across desktop, tablet, and mobile */
+.experience-card-wrap {
+  flex: 1 1 320px;
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+}
+.experience-card {
+  width: 100%;
+  height: 100%;
+  overflow-wrap: anywhere;
+}
+.experience-logo {
+  max-width: 100%;
+}
+@media (max-width: 767.98px) {
+  .experience-card-wrap {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .experience-card {
+    min-height: 0;
+  }
+}
+
+
+/* Keep experience cards side by side when there is room */
+.experience-card-wrap {
+  flex: 1 1 calc(50% - 12px);
+}
+@media (max-width: 575.98px) {
+  .experience-card-wrap {
+    flex: 1 1 100%;
+  }
+}
+
+
+/* Stack experience cards on small screens */
+@media (max-width: 767.98px) {
+  .experience-card-wrap {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+
+@media (max-width: 767.98px) {
+  .experience > .row {
+    row-gap: 16px;
+  }
+}
+
+
+.profile-role {
+  margin: 8px 0;
+  color: #eee;
+  font-size: 18px;
+  font-weight: 600;
+}
+@media (max-width: 575.98px) {
+  .profile-role {
+    font-size: 16px;
   }
 }
